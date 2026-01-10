@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "hive-oliver": {
+      "command": "node",
+      "args": ["dist/mcp/server.js"],
+      "cwd": "/path/to/Mind-Hive-2.0",
+      "env": {
+        "HIVE_DATA_DIR": "/path/to/data/oliver"
+      }
+    },
+    "hive-elias": {
+      "command": "node",
+      "args": ["dist/mcp/server.js"],
+      "cwd": "/path/to/Mind-Hive-2.0",
+      "env": {
+        "HIVE_DATA_DIR": "/path/to/data/elias"
+      }
+    }
+  }
+}
